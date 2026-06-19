@@ -1,6 +1,4 @@
-# Opps-ex2-
-
-a 
+a. SimplePasswordGenerator
 
 import java.util.Scanner;
 import java.util.Random;
@@ -62,7 +60,7 @@ public class SimplePasswordGenerator {
 
 
 
-b 
+b . MultiplesOf9And3
 
 import java.util.Scanner;
 
