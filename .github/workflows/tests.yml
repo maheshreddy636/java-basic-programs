@@ -17,6 +17,10 @@ jobs:
         with:
           persist-credentials: false
       - name: Compile exercises for Java 11
-        run: javac --release 11 -d . *.java tests/TwoPointerChecks.java
+        run: javac --release 11 -d . *.java tests/*.java
       - name: Cross-check two-pointer results
         run: java TwoPointerChecks
+      - name: Check offline range queries and sample I/O
+        run: |
+          java -Xmx128m RepeatChecks
+          java RepeatQueries < tests/repeats.in | diff -u tests/repeats.out -
